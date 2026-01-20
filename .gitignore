@@ -1,0 +1,36 @@
+# 数据文件夹
+data/
+
+# 图片文件
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Word文档
+*.docx
+*.doc
+
+# 快捷方式
+*.lnk
+
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 其他
+*.log
